@@ -37,6 +37,6 @@ URL: /auth/registration?email=email&authcode=authcode
 최종 유저 등록 작업. 이 과정을 통해서 User의 Status 정보가 USE로 바뀌게 됨
 
 ### 토큰 발급 ###
-URL: /auth/toeken (BASIC Auth 사용됨)
+URL: /auth/token (BASIC Auth 사용됨)
 
 토큰 발급 작업. 토큰은 발급된 이후 최초에 한번만 발급됨
